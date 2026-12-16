@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Виталий Слета — дизайнер презентаций PowerPoint</title>
+    <meta name="description" content="Собираю презентации для защиты проектов, конкурсов и выступлений: структура, типографика, цвет, схемы и инфографика.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ================= ШАПКА И МЕНЮ ================= -->
+<header class="header" id="header">
+    <div class="container header__inner">
+
+        <a href="#hero" class="logo">
+            <span class="logo__mark">ВС</span>
+            <span class="logo__text">
+                <strong>Виталий Слета</strong>
+                <small>дизайнер презентаций</small>
+            </span>
+        </a>
+
+        <!-- Бургер работает на скрытом чекбоксе, без JavaScript -->
+        <input type="checkbox" id="navToggle" class="nav-toggle" hidden>
+        <label for="navToggle" class="burger" aria-label="Открыть меню">
+            <span></span><span></span><span></span>
+        </label>
+
+        <nav class="nav" id="nav">
+            <a href="#about" class="nav__link">Обо мне</a>
+            <a href="#works" class="nav__link">Работы</a>
+            <a href="#course" class="nav__link">Обучение</a>
+            <a href="#services" class="nav__link">Услуги</a>
+            <a href="#process" class="nav__link">Как я работаю</a>
+            <a href="#contacts" class="nav__link">Контакты</a>
+        </nav>
+
+    </div>
+</header>
+
+<main>
+
+    <!-- ================= ПЕРВЫЙ ЭКРАН ================= -->
+    <section class="hero" id="hero">
+        <div class="container hero__inner">
+
+            <div class="hero__text">
+                <p class="hero__badge"><span class="dot"></span> Открыт к новым заказам</p>
+
+                <h1 class="hero__title">Презентации, которые понятны без объяснений</h1>
+
+                <p class="hero__lead">
+                    Собираю слайды для защиты проектов, конкурсов и выступлений: структура,
+                    типографика, цвет, схемы и инфографика. Не «красивые картинки»,
+                    а слайды, по которым видно мысль.
+                </p>
+
+                <div class="hero__actions">
+                    <a href="#works" class="btn">Смотреть работы</a>
+                    <a href="#contacts" class="btn btn--ghost">Обсудить проект</a>
+                </div>
+
+                <!-- Цифры: значения анимирует JavaScript -->
+                <ul class="stats">
+                    <li class="stats__item"><strong data-count="10">0</strong><span>работ в портфолио</span></li>
+                    <li class="stats__item"><strong data-count="323">0</strong><span>слайда собрано</span></li>
+                    <li class="stats__item"><strong data-count="3">0</strong><span>года опыта</span></li>
+                    <li class="stats__item"><strong data-count="24">0</strong><span>часа срочный заказ</span></li>
+                </ul>
+            </div>
+
+            <!-- Портрет: вертикальное фото -->
+            <div class="hero__photo">
+                <img src="images/portrait.jpg" alt="Виталий Слета, дизайнер презентаций">
+                <span class="hero__photo-badge">62 слайда<br><small>мой конкурсный автопортрет</small></span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= ОБО МНЕ ================= -->
+    <section class="section" id="about">
+        <div class="container">
+
+            <h2 class="section__title reveal">Кто собирает вашу презентацию</h2>
+
+            <div class="about">
+
+                <div class="about__text reveal">
+                    <p>
+                        Меня зовут Виталий Слета. Учусь в БГПУ им. М. Акмуллы на ИФМЦН
+                        и уже несколько лет собираю презентации: сначала для своих
+                        выступлений, потом по заказам — для однокурсников, преподавателей
+                        и студенческих объединений.
+                    </p>
+                    <p>
+                        Начинал с того, что переделывал чужие слайды: убирал лишний текст,
+                        приводил шрифты и цвета к одному виду, превращал списки цифр
+                        в диаграммы. Так сложился мой подход:
+                        <strong>сначала структура и смысл, потом оформление</strong>.
+                    </p>
+                    <p>
+                        Кроме презентаций я организую мероприятия в вузе и работаю
+                        инструктором по сапсёрфингу. Первое научило держать дедлайн
+                        и разговаривать с заказчиком, второе — спокойно объяснять
+                        сложное простыми словами.
+                    </p>
+                </div>
+
+                <aside class="about__side reveal">
+                    <h3>Инструменты</h3>
+                    <ul class="chips">
+                        <li>PowerPoint</li>
+                        <li>Google Slides</li>
+                        <li>Canva</li>
+                        <li>Figma</li>
+                        <li>Диаграммы</li>
+                        <li>Инфографика</li>
+                        <li>Типографика</li>
+                        <li>Редизайн</li>
+                    </ul>
+
+                    <h3>Коротко о работе</h3>
+                    <ul class="facts">
+                        <li>Уровень PowerPoint — продвинутый</li>
+                        <li>Срочный заказ — за сутки</li>
+                        <li>Работаю по всей России онлайн</li>
+                    </ul>
+                </aside>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= РАБОТЫ (тёмный блок) ================= -->
+    <section class="section section--dark" id="works">
+        <div class="container">
+
+            <h2 class="section__title reveal">Работы</h2>
+            <p class="section__lead reveal">
+                Десять проектов для конкурсов, профкома и студенческих объединений.
+                Нажмите на обложку или миниатюру — откроется галерея слайдов.
+            </p>
+
+            <!-- Фильтр по категориям: переключает JavaScript -->
+            <div class="filter" id="filter">
+                <button type="button" class="filter__btn is-active" data-filter="all">Все</button>
+                <button type="button" class="filter__btn" data-filter="autoportret">Автопортреты</button>
+                <button type="button" class="filter__btn" data-filter="contest">Конкурсы</button>
+                <button type="button" class="filter__btn" data-filter="layout">Оформление</button>
+                <button type="button" class="filter__btn" data-filter="event">Мероприятия</button>
+                <button type="button" class="filter__btn" data-filter="club">Объединения</button>
+            </div>
+
+            <!-- Сетка работ: data-work — номер папки, data-category — категория -->
+            <div class="works" id="worksGrid">
+
+                <!-- Крупная работа: твой личный конкурсный автопортрет -->
+                <article class="work-card is-featured reveal" data-work="9" data-category="autoportret">
+                    <div class="work-card__cover">
+                        <img src="images/work-9.1.jpg" alt="Автопортрет на конкурс «Студенческий лидер РБ»">
+                        <span class="work-card__badge">62 слайда</span>
+                    </div>
+                    <div class="work-card__body">
+                        <p class="work-card__type">Конкурс · автопортрет</p>
+                        <h3>Автопортрет · Студенческий лидер РБ</h3>
+                        <p class="work-card__text">
+                            Конкурсный автопортрет республиканского уровня: личная история,
+                            общественная деятельность и проекты — 62 слайда. Приводил большой
+                            материал к единой логике и держал один стиль на всём выступлении.
+                        </p>
+                        <div class="work-card__thumbs"></div>
+                    </div>
+                </article>
+
+                <!-- 1. Правки в чужую конкурсную презентацию -->
+                <article class="work-card reveal" data-work="1" data-category="contest">
+                    <div class="work-card__cover">
+                        <img src="images/work-1.1.jpg" alt="Правки в презентацию для конкурса «Студенческий лидер РФ»">
+                        <span class="work-card__badge">11 слайдов</span>
+                    </div>
+                    <div class="work-card__body">
+                        <p class="work-card__type">Конкурс · правки</p>
+                        <h3>Студенческий лидер РФ</h3>
+                        <p class="work-card__text">
+                            Правки в конкурсную презентацию перед выступлением: перестроил порядок
+                            слайдов, привёл шрифты и отступы к одному виду, убрал лишний текст
+                            и расставил акценты. Работа срочная — уложились до защиты.
+                        </p>
+                        <div class="work-card__thumbs"></div>
+                    </div>
+                </article>
+
+                <!-- 2. Профком: адаптационная смена -->
+                <article class="work-card reveal" data-work="2" data-category="event">
+                    <div class="work-card__cover">
+                        <img src="images/work-2.1.jpg" alt="Презентация профкома на адаптационную смену">
+                        <span class="work-card__badge">24 слайда</span>
+                    </div>
+                    <div class="work-card__body">
+                        <p class="work-card__type">Мероприятие · профком</p>
+                        <h3>Адаптационная смена первокурсников</h3>
+                        <p class="work-card__text">
+                            Презентация для знакомства первокурсников с профкомом: расписание смены,
+                            направления работы, команда. Собрал материал в один стиль и добавил схемы,
+                            чтобы информация читалась с экрана в зале.
+                        </p>
+                        <div class="work-card__thumbs"></div>
+                    </div>
+                </article>
+
+                <!-- 3. Ты лидер Акмуллинского -->
+                <article class="work-card reveal" data-work="3" data-category="contest">
+                    <div class="work-card__cover">
+                        <img src="images/work-3.1.jpg" alt="Презентация на конкурс «Ты лидер Акмуллинского»">
+                        <span class="work-card__badge">53 слайда</span>
+                    </div>
+                    <div class="work-card__body">
+                        <p class="work-card__type">Конкурс</p>
+                        <h3>Ты лидер Акмуллинского</h3>
+                        <p class="work-card__text">
+                            Крупная конкурсная презентация на 53 слайда: этапы участия, достижения,
+                            общественная работа и проекты. Разбил большой объём материала по разделам,
+                            чтобы выступающему было удобно идти по слайдам.
+                        </p>
+                        <div class="work-card__thumbs"></div>
+                    </div>
+                </article>
+
+                <!-- 4. Приёмная кампания -->
+                <article class="work-card reveal" data-work="4" data-category="contest">
+                    <div class="work-card__cover">
+                        <img src="images/work-4.1.jpg" alt="Приёмная кампания для конкурса «Ты лидер ПФО»">
+                        <span class="work-card__badge">31 слайд</span>
+                    </div>
+                    <div class="work-card__body">
+                        <p class="work-card__type">Конкурс</p>
+                        <h3>Приёмная кампания · Ты лидер ПФО</h3>
+                        <p class="work-card__text">
+                            Презентация приёмной кампании для конкурса окружного уровня: результаты
+                            работы с абитуриентами, показатели и выводы. Главные цифры вынес крупно,
+                            подробности собрал в таблицы и диаграммы.
+                        </p>
+                        <div class="work-card__thumbs"></div>
+                    </div>
+                </article>
+
+                <!-- 5. Оформление для команды профбюро ИФМЦН -->
+                <article class="work-card reveal" data-work="5" data-category="layout">
+                    <div class="work-card__cover">
+                        <img src="images/work-5.1.jpg" alt="Презентация команды профбюро ИФМЦН на конкурс «Ты лидер ПФО»">
+                        <span class="work-card__badge">65 слайдов</span>
+                    </div>
+                    <div class="work-card__body">
+                        <p class="work-card__type">Оформление · конкурс</p>
+                        <h3>Презентация команды профбюро ИФМЦН · Ты лидер ПФО</h3>
+                        <p class="work-card__text">
+                            Конкурсная презентация команды профбюро ИФМЦН — 65 слайдов: единый стиль,
+                            сетка и типографика, таблицы с результатами сведены к читаемому виду.
+                            Материал и содержание — команды, оформление — моё.
+                        </p>
+                        <div class="work-card__thumbs"></div>
+                    </div>
+                </article>
+
+                <!-- 6. Оформление для студсовета общежития №1 -->
+                <article class="work-card reveal" data-work="6" data-category="layout">
+                    <div class="work-card__cover">
+                        <img src="images/work-6.1.jpg" alt="Информационная работа студсовета общежития №1">
+                        <span class="work-card__badge">10 слайдов</span>
+                    </div>
+                    <div class="work-card__body">
+                        <p class="work-card__type">Оформление · конкурс</p>
+                        <h3>Информационная работа · студсовет общежития №1</h3>
+                        <p class="work-card__text">
+                            Вёрстка конкурсной презентации студсовета общежития №1 про информационную
+                            работу: десять плотных слайдов, схема с проблемами и решениями, блоки
+                            приведены к одному виду. Содержание — студсовета, оформление — моё.
+                        </p>
+                        <div class="work-card__thumbs"></div>
+                    </div>
+                </article>
+
+                <!-- 7. Оформление автопортрета студсовета общежития №1 -->
+                <article class="work-card reveal" data-work="7" data-category="layout">
+                    <div class="work-card__cover">
+                        <img src="images/work-7.1.jpg" alt="Автопортрет студсовета общежития №1 на конкурсе студсоветов">
+                        <span class="work-card__badge">34 слайда</span>
+                    </div>
+                    <div class="work-card__body">
+                        <p class="work-card__type">Оформление · конкурс</p>
+                        <h3>Автопортрет студсовета · общежитие №1</h3>
+                        <p class="work-card__text">
+                            Конкурсное представление студсовета общежития №1 — 34 слайда: единый стиль,
+                            крупные заголовки, аккуратные блоки с фотографиями и результатами работы.
+                            Содержание — студсовета, оформление — моё.
+                        </p>
+                        <div class="work-card__thumbs"></div>
+                    </div>
+                </article>
+
+                <!-- 8. ССК «Арслан» -->
+                <article class="work-card reveal" data-work="8" data-category="club">
+                    <div class="work-card__cover">
+                        <img src="images/work-8.1.jpg" alt="Презентация студенческого спортивного клуба «Арслан»">
+                        <span class="work-card__badge">26 слайдов</span>
+                    </div>
+                    <div class="work-card__body">
+                        <p class="work-card__type">Объединение</p>
+                        <h3>Студенческий спортивный клуб «Арслан»</h3>
+                        <p class="work-card__text">
+                            Презентация клуба: направления, спортивные результаты, состав, тренировки
+                            и мероприятия. Достижения собрал в отдельный блок с таблицей и выделил цифры —
+                            победы и места читаются с первого взгляда.
+                        </p>
+                        <div class="work-card__thumbs"></div>
+                    </div>
+                </article>
+
+                <!-- 10. Оформление автопортрета руководителя ССК «Арслан» -->
+                <article class="work-card reveal" data-work="10" data-category="layout">
+                    <div class="work-card__cover">
+                        <img src="images/work-10.1.jpg" alt="Оформление конкурсной презентации руководителя ССК «Арслан» на АССК ФЕСТ">
+                        <span class="work-card__badge">7 слайдов</span>
+                    </div>
+                    <div class="work-card__body">
+                        <p class="work-card__type">Оформление · конкурс</p>
+                        <h3>Автопортрет руководителя ССК «Арслан» · АССК ФЕСТ</h3>
+                        <p class="work-card__text">
+                            Оформление конкурсной презентации руководителя студенческого спортивного
+                            клуба «Арслан» для фестиваля АССК: энергичный тёмно-синий стиль, крупный
+                            заголовок, фотография и цитата на первом слайде. Содержание — участника,
+                            оформление — моё.
+                        </p>
+                        <div class="work-card__thumbs"></div>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="works__empty" id="worksEmpty" hidden>В этой категории пока нет работ.</p>
+
+        </div>
+    </section>
+
+    <!-- ================= УСЛУГИ ================= -->
+    <section class="section" id="services">
+        <div class="container">
+
+            <h2 class="section__title reveal">Услуги</h2>
+            <p class="section__lead reveal">Стоимость зависит от объёма и срока. Точную цену называю после того, как увижу материал.</p>
+
+            <div class="cards">
+
+                <article class="card reveal">
+                    <h3 class="card__title">Презентация под ключ</h3>
+                    <p class="card__price">от 2 500 ₽</p>
+                    <ul class="card__list">
+                        <li>Разбор темы и структура слайдов</li>
+                        <li>Оформление до 15 слайдов</li>
+                        <li>Схемы, диаграммы, таблицы</li>
+                        <li>Срок 3–5 дней</li>
+                    </ul>
+                    <a href="#contacts" class="btn btn--full">Заказать</a>
+                </article>
+
+                <article class="card card--accent reveal">
+                    <span class="card__tag">Чаще всего заказывают</span>
+                    <h3 class="card__title">Редизайн готовой презентации</h3>
+                    <p class="card__price">от 1 500 ₽</p>
+                    <ul class="card__list">
+                        <li>Приведение к одному стилю</li>
+                        <li>Шрифты, цвета, сетка, выравнивание</li>
+                        <li>Сокращение лишнего текста</li>
+                        <li>Срок 1–2 дня</li>
+                    </ul>
+                    <a href="#contacts" class="btn btn--full">Заказать</a>
+                </article>
+
+                <article class="card reveal">
+                    <h3 class="card__title">Срочная помощь</h3>
+                    <p class="card__price">от 3 500 ₽</p>
+                    <ul class="card__list">
+                        <li>Защита завтра, слайды не готовы</li>
+                        <li>Сборка за сутки</li>
+                        <li>Работа вечером и онлайн</li>
+                        <li>Правки по ходу работы</li>
+                    </ul>
+                    <a href="#contacts" class="btn btn--full">Заказать</a>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= ОБУЧЕНИЕ ================= -->
+    <section class="section section--tint" id="course">
+        <div class="container">
+
+            <h2 class="section__title reveal">Обучение: презентации с нуля</h2>
+            <p class="section__lead reveal">
+                Индивидуальные онлайн-занятия один на один. Проходим всю цепочку — от разбора темы
+                до готового файла, который не стыдно показать на защите. Занимаемся по вашим
+                презентациям: разбираем то, что есть, и переделываем вместе.
+            </p>
+
+            <div class="course">
+
+                <!-- Четыре модуля программы -->
+                <ol class="modules">
+                    <li class="module reveal">
+                        <span class="module__num">01</span>
+                        <div>
+                            <h3>Структура и сценарий</h3>
+                            <p>Как разложить тему на слайды, сколько текста оставлять, что говорить вслух, а что показывать.</p>
+                        </div>
+                    </li>
+                    <li class="module reveal">
+                        <span class="module__num">02</span>
+                        <div>
+                            <h3>Типографика и сетка</h3>
+                            <p>Шрифты, размеры, выравнивание, отступы. Почему «красиво» — это прежде всего ровно.</p>
+                        </div>
+                    </li>
+                    <li class="module reveal">
+                        <span class="module__num">03</span>
+                        <div>
+                            <h3>Цвет и графика</h3>
+                            <p>Палитра из трёх цветов, контраст на проекторе, схемы и диаграммы вместо списков цифр.</p>
+                        </div>
+                    </li>
+                    <li class="module reveal">
+                        <span class="module__num">04</span>
+                        <div>
+                            <h3>Сборка и защита</h3>
+                            <p>Единый стиль на всём файле, правки, экспорт в PDF, репетиция выступления и ответы на вопросы.</p>
+                        </div>
+                    </li>
+                </ol>
+
+                <!-- Формат и стоимость -->
+                <aside class="course__offer reveal">
+                    <h3>Что входит</h3>
+                    <ul class="course__list">
+                        <li>6 занятий по 60 минут</li>
+                        <li>Онлайн, один на один</li>
+                        <li>Домашние задания с разбором</li>
+                        <li>Работаем по вашим презентациям</li>
+                        <li>Записи занятий остаются у вас</li>
+                    </ul>
+
+                    <p class="course__price">
+                        4 900 ₽
+                        <small>курс из 6 занятий · одно занятие — 900 ₽</small>
+                    </p>
+
+                    <a href="#courseForm" class="btn btn--full">Записаться на курс</a>
+                </aside>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= КАК Я РАБОТАЮ ================= -->
+    <section class="section" id="process">
+        <div class="container">
+
+            <h2 class="section__title reveal">Как я работаю</h2>
+
+            <ol class="process">
+                <li class="process__step reveal">
+                    <span class="process__num">01</span>
+                    <h3>Разговор</h3>
+                    <p>Выясняю тему, аудиторию и сколько времени отведено на выступление.</p>
+                </li>
+                <li class="process__step reveal">
+                    <span class="process__num">02</span>
+                    <h3>Структура</h3>
+                    <p>Собираю план слайдов и показываю его до того, как начну оформлять.</p>
+                </li>
+                <li class="process__step reveal">
+                    <span class="process__num">03</span>
+                    <h3>Макет</h3>
+                    <p>Делаю 2–3 слайда в выбранном стиле — на утверждение.</p>
+                </li>
+                <li class="process__step reveal">
+                    <span class="process__num">04</span>
+                    <h3>Сборка</h3>
+                    <p>Оформляю всё, готовлю схемы, диаграммы и таблицы.</p>
+                </li>
+                <li class="process__step reveal">
+                    <span class="process__num">05</span>
+                    <h3>Правки</h3>
+                    <p>Две итерации бесплатно, затем отдаю исходник и PDF для показа.</p>
+                </li>
+            </ol>
+
+        </div>
+    </section>
+
+    <!-- ================= ВИДЕО ================= -->
+    <section class="section video-section" id="video">
+        <div class="container video">
+
+            <div class="video__text reveal">
+                <h2 class="section__title">Как я собираю слайд</h2>
+                <p>
+                    Таймлапс рабочего процесса: от пустого файла до готового оформления.
+                    Видно, как строится сетка, подбираются шрифты и цвета, а текст
+                    постепенно превращается в схему.
+                </p>
+                <p class="video__note">Плеер не запускается сам — видео стартует по нажатию.</p>
+            </div>
+
+            <div class="video__box reveal">
+                <!-- Свой ролик: файл video.mp4 рядом с index.html -->
+                <div class="video__player">
+                    <video id="promoVideo" controls preload="metadata" playsinline>
+                        <source src="video.mp4" type="video/mp4">
+                        Ваш браузер не поддерживает видео. Скачайте файл по ссылке.
+                    </video>
+                </div>
+
+                <!-- Подпись под видео -->
+                <p class="video__caption">Процесс моей работы</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= ОТЗЫВЫ ================= -->
+    <section class="section" id="reviews">
+        <div class="container">
+
+            <h2 class="section__title reveal">Отзывы</h2>
+
+            <div class="reviews">
+                <blockquote class="review reveal">
+                    <p>«Оформление переделали за день, защита прошла спокойно. Отдельно помогли сократить текст на слайдах».</p>
+                    <footer>Анна · защита курсовой</footer>
+                </blockquote>
+                <blockquote class="review reveal">
+                    <p>«Собрал материал так, что его не стыдно показать на педсовете: таблицы читаются с последнего ряда».</p>
+                    <footer>Преподаватель математики</footer>
+                </blockquote>
+                <blockquote class="review reveal">
+                    <p>«Помог с презентацией к мероприятию: успел за вечер и оставил шаблон на будущее».</p>
+                    <footer>Организатор студенческого клуба</footer>
+                </blockquote>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= ЧАСТЫЕ ВОПРОСЫ ================= -->
+    <section class="section section--tint" id="faq">
+        <div class="container">
+
+            <h2 class="section__title reveal">Частые вопросы</h2>
+
+            <div class="faq reveal" id="faq">
+                <div class="faq__item">
+                    <button type="button" class="faq__question">Сколько ждать?</button>
+                    <div class="faq__answer">
+                        <p>Обычный заказ — 3–5 дней, редизайн — 1–2 дня, срочный — от суток.</p>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <button type="button" class="faq__question">В каком формате отдаёте работу?</button>
+                    <div class="faq__answer">
+                        <p>PPTX для правок, PDF для показа и папку с исходными изображениями.</p>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <button type="button" class="faq__question">Сколько правок входит в работу?</button>
+                    <div class="faq__answer">
+                        <p>Две итерации бесплатно. Дальше — по договорённости, обычно уже по мелочи.</p>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <button type="button" class="faq__question">Работаете удалённо?</button>
+                    <div class="faq__answer">
+                        <p>Да, по всей России: переписка, созвон, передача файлов. Город не имеет значения.</p>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <button type="button" class="faq__question">Что нужно от меня?</button>
+                    <div class="faq__answer">
+                        <p>Тема и требования, плюс материал: текст, таблицы, картинки, логотипы. Если материала нет — соберём вместе.</p>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <button type="button" class="faq__question">Как проходит обучение?</button>
+                    <div class="faq__answer">
+                        <p>Индивидуально онлайн, шесть занятий по часу. Программа из четырёх модулей, занимаемся по вашим презентациям.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= КОНТАКТЫ И ДВЕ ЗАЯВКИ ================= -->
+    <section class="section" id="contacts">
+        <div class="container">
+
+            <h2 class="section__title reveal">Связаться или оставить заявку</h2>
+            <p class="section__lead reveal">
+                Две заявки на выбор: заказать презентацию или записаться на обучение.
+                Отвечаю в течение дня, с ценой и сроком.
+            </p>
+
+            <ul class="contact-row reveal">
+                <li>
+                    <span>Телефон</span>
+                    <a href="tel:+79780537895">8 978 053-78-95</a>
+                </li>
+                <li>
+                    <span>Почта</span>
+                    <a href="mailto:vitalik.sleta@bk.ru">vitalik.sleta@bk.ru</a>
+                </li>
+                <li>
+                    <span>ВКонтакте</span>
+                    <a href="https://vk.ru/vitalyaaja" target="_blank" rel="noopener">vk.ru/vitalyaaja</a>
+                </li>
+            </ul>
+
+            <div class="requests">
+
+                <!-- ---------- Заявка №1: заказ презентации ---------- -->
+                <form class="form js-form reveal" data-type="Заказ презентации" novalidate>
+                    <h3 class="form__title">Заказать презентацию</h3>
+                    <p class="form__hint">Расскажите про задачу — вернусь с ценой и сроком.</p>
+
+                    <div class="form__row">
+                        <div class="form__field">
+                            <label for="oName">Имя</label>
+                            <input type="text" id="oName" name="name" placeholder="Виталий"
+                                   autocomplete="given-name"
+                                   data-rule="name" data-empty="Введите имя">
+                            <small class="form__error"></small>
+                        </div>
+
+                        <div class="form__field">
+                            <label for="oSurname">Фамилия</label>
+                            <input type="text" id="oSurname" name="surname" placeholder="Слета"
+                                   autocomplete="family-name"
+                                   data-rule="surname" data-empty="Введите фамилию">
+                            <small class="form__error"></small>
+                        </div>
+                    </div>
+
+                    <div class="form__row">
+                        <div class="form__field">
+                            <label for="oPhone">Телефон</label>
+                            <input type="tel" id="oPhone" name="phone" placeholder="+7 (___) ___-__-__"
+                                   autocomplete="tel" data-rule="phone">
+                            <small class="form__error"></small>
+                        </div>
+
+                        <div class="form__field">
+                            <label for="oEmail">Электронная почта</label>
+                            <input type="email" id="oEmail" name="email" placeholder="you@example.com"
+                                   autocomplete="email" data-rule="email"
+                                   data-empty="Введите почту">
+                            <small class="form__error"></small>
+                        </div>
+                    </div>
+
+                    <div class="form__field">
+                        <label for="oType">Что нужно</label>
+                        <select id="oType" name="type" data-rule="select" data-empty="Выберите вариант">
+                            <option value="">— выберите —</option>
+                            <option value="Презентация под ключ">Презентация под ключ</option>
+                            <option value="Редизайн готовой презентации">Редизайн готовой презентации</option>
+                            <option value="Срочная помощь">Срочная помощь за сутки</option>
+                            <option value="Пока не знаю">Пока не знаю, нужен совет</option>
+                        </select>
+                        <small class="form__error"></small>
+                    </div>
+
+                    <div class="form__field">
+                        <label for="oMessage">Задача</label>
+                        <textarea id="oMessage" name="message" rows="4"
+                                  placeholder="Тема выступления, срок, что уже есть из материала"
+                                  data-rule="message"
+                                  data-short="Слишком коротко — хотя бы 10 символов"
+                                  data-empty="Напишите пару слов о задаче"></textarea>
+                        <small class="form__error"></small>
+                    </div>
+
+                    <button type="submit" class="btn btn--full" data-submit>Отправить заявку</button>
+
+                    <div class="form__progress" data-progress hidden>
+                        <div class="form__progress-bar"><span data-progress-fill></span></div>
+                        <p data-progress-text>Отправляем заявку…</p>
+                    </div>
+
+                    <p class="form__success" data-success hidden>
+                        Заявка на презентацию отправлена. Спасибо! Отвечу на указанную почту или по телефону.
+                    </p>
+                </form>
+
+                <!-- ---------- Заявка №2: запись на курс ---------- -->
+                <form class="form js-form reveal" id="courseForm" data-type="Запись на курс" novalidate>
+                    <h3 class="form__title">Записаться на обучение</h3>
+                    <p class="form__hint">Индивидуальные занятия один на один, программа из четырёх модулей.</p>
+
+                    <div class="form__field">
+                        <label for="cName">Имя</label>
+                        <input type="text" id="cName" name="name" placeholder="Виталий"
+                               autocomplete="given-name"
+                               data-rule="name" data-empty="Введите имя">
+                        <small class="form__error"></small>
+                    </div>
+
+                    <div class="form__row">
+                        <div class="form__field">
+                            <label for="cPhone">Телефон</label>
+                            <input type="tel" id="cPhone" name="phone" placeholder="+7 (___) ___-__-__"
+                                   autocomplete="tel" data-rule="phone">
+                            <small class="form__error"></small>
+                        </div>
+
+                        <div class="form__field">
+                            <label for="cEmail">Электронная почта</label>
+                            <input type="email" id="cEmail" name="email" placeholder="you@example.com"
+                                   autocomplete="email" data-rule="email"
+                                   data-empty="Введите почту">
+                            <small class="form__error"></small>
+                        </div>
+                    </div>
+
+                    <div class="form__field">
+                        <label for="cLevel">Ваш уровень</label>
+                        <select id="cLevel" name="level" data-rule="select" data-empty="Выберите уровень">
+                            <option value="">— выберите —</option>
+                            <option value="С нуля">С нуля, никогда не собирал презентации</option>
+                            <option value="Что-то умею">Что-то умею, но выходит неаккуратно</option>
+                            <option value="Уверенно">Собираю уверенно, хочу довести до уровня</option>
+                        </select>
+                        <small class="form__error"></small>
+                    </div>
+
+                    <div class="form__field">
+                        <label for="cMessage">Чему хотите научиться</label>
+                        <textarea id="cMessage" name="message" rows="4"
+                                  placeholder="Например: перестать перегружать слайды текстом"
+                                  data-rule="message"
+                                  data-short="Чуть подробнее — хотя бы 10 символов"
+                                  data-empty="Напишите, что хотите освоить"></textarea>
+                        <small class="form__error"></small>
+                    </div>
+
+                    <button type="submit" class="btn btn--full" data-submit>Отправить заявку</button>
+
+                    <div class="form__progress" data-progress hidden>
+                        <div class="form__progress-bar"><span data-progress-fill></span></div>
+                        <p data-progress-text>Отправляем заявку…</p>
+                    </div>
+
+                    <p class="form__success" data-success hidden>
+                        Заявка на обучение отправлена. Спасибо! Напишу, чтобы согласовать время первого занятия.
+                    </p>
+                </form>
+
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- ================= ПОДВАЛ ================= -->
+<footer class="footer">
+    <div class="container footer__inner">
+
+        <div class="footer__col">
+            <p class="footer__name">Виталий Слета</p>
+            <p class="footer__about">Дизайнер презентаций PowerPoint. Структура, типографика, цвет, схемы и инфографика.</p>
+        </div>
+
+        <div class="footer__col">
+            <p class="footer__title">Разделы</p>
+            <ul class="footer__menu">
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#works">Работы</a></li>
+                <li><a href="#course">Обучение</a></li>
+                <li><a href="#services">Услуги</a></li>
+                <li><a href="#process">Как я работаю</a></li>
+                <li><a href="#faq">Вопросы</a></li>
+                <li><a href="#contacts">Оставить заявку</a></li>
+            </ul>
+        </div>
+
+        <div class="footer__col">
+            <p class="footer__title">Контакты</p>
+            <ul class="footer__contacts">
+                <li><a href="tel:+79780537895">8 978 053-78-95</a></li>
+                <li><a href="mailto:vitalik.sleta@bk.ru">vitalik.sleta@bk.ru</a></li>
+                <li><a href="https://vk.ru/vitalyaaja" target="_blank" rel="noopener">ВКонтакте</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <p class="footer__copy">© <span id="year">2026</span> Виталий Слета. Все права защищены.</p>
+</footer>
+
+<!-- ================= ГАЛЕРЕЯ СЛАЙДОВ ================= -->
+<div class="modal" id="gallery" role="dialog" aria-hidden="true">
+    <button type="button" class="modal__close" id="galleryClose" aria-label="Закрыть">×</button>
+    <button type="button" class="modal__nav modal__nav--prev" id="galleryPrev" aria-label="Предыдущий слайд">‹</button>
+
+    <figure class="modal__figure">
+        <img id="galleryImage" src="" alt="">
+        <figcaption id="galleryCaption"></figcaption>
+    </figure>
+
+    <button type="button" class="modal__nav modal__nav--next" id="galleryNext" aria-label="Следующий слайд">›</button>
+    <p class="modal__counter" id="galleryCounter">1 / 5</p>
+</div>
+
+<!-- Кнопка возврата наверх -->
+<button type="button" class="to-top" id="toTop" aria-label="Наверх">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
